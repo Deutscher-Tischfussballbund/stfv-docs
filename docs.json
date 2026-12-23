@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T16:56:58+00:00",
+  "generated": "2026-12-23T09:58:24+00:00",
   "site": "STFV Dokumente",
   "documents": [
     {
@@ -92,6 +92,18 @@
       "subtitle": "",
       "url": "/docs/Modalit%C3%A4ten_Spielbetriebes_Classic.html",
       "pdf": "/assets/pdf/Modalitäten_Spielbetriebes_Classic.pdf",
+      "source": "",
+      "template": "stfv",
+      "section_numbering": "arabic",
+      "lang": "de",
+      "home": false
+    },
+    {
+      "slug": "Modalit%C3%A4ten_Spielbetriebes_Classic_2027",
+      "title": "Modalitäten des Spielbetriebes Classic",
+      "subtitle": "Saison 2027",
+      "url": "/docs/Modalit%C3%A4ten_Spielbetriebes_Classic_2027.html",
+      "pdf": "/assets/pdf/Modalitäten_Spielbetriebes_Classic_2027.pdf",
       "source": "",
       "template": "stfv",
       "section_numbering": "arabic",
