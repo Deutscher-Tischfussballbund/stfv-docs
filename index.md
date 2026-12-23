@@ -21,6 +21,7 @@ subtitle: "Offizielle Verbandsdokumente des Saarländischen Tischfußballverband
 | [Spielordnung Classic](docs/Spielordnung_Classic.html) | [PDF](assets/pdf/Spielordnung_Classic.pdf) |
 | [Spielordnung Pro](docs/Spielordnung_Pro.html) | [PDF](assets/pdf/Spielordnung_Pro.pdf) |
 | [Turnierordnung](docs/Tunierordnung.html) | [PDF](assets/pdf/Tunierordnung.pdf) |
+| [Modalitäten des Spielbetriebes STFV Classic für die Saison 2027](docs/Modalitäten_Spielbetriebes_Classic_2027.html) | [PDF](assets/pdf/Modalitäten_Spielbetriebes_Classic_2027.pdf) |
 
 <!--
 | [Informationen zum Spielmodus und -ablauf Proliga 2026](docs/Informationen_Proliga.html) | [PDF](assets/pdf/Informationen_Proliga.pdf) |
